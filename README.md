@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0283-move-zeroes) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0049-group-anagrams) |
+| [0169-majority-element](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0242-valid-anagram) |
@@ -231,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0191-number-of-1-bits) |
 | [0347-top-k-frequent-elements](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0347-top-k-frequent-elements) |
@@ -243,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0049-group-anagrams) |
+| [0169-majority-element](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0347-top-k-frequent-elements) |
@@ -305,5 +309,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0347-top-k-frequent-elements) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
