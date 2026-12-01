@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0051-n-queens) |
+| [0054-spiral-matrix](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0066-plus-one) |
 | [0118-pascals-triangle](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0119-pascals-triangle-ii) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0054-spiral-matrix) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0329-longest-increasing-path-in-a-matrix) |
 ## Hash Table
 |  |
@@ -274,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/0054-spiral-matrix) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/ganesh-khandekar/leetcodeprofile/tree/master/3304-find-the-k-th-character-in-string-game-i) |
